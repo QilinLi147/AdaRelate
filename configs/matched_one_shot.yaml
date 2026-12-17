@@ -1,0 +1,9 @@
+schema: adarelate_frozen_control_v1
+variant: one_shot_topk
+dataset: mped
+base_config: mped.yaml
+routing_difference: ranking is fixed before acquisition
+encoder_matched: true
+evidence_budget_matched: true
+actor_critic: false
+

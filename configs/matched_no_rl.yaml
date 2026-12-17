@@ -1,0 +1,9 @@
+schema: adarelate_frozen_control_v1
+variant: no_rl_static
+dataset: mped
+base_config: mped.yaml
+routing_difference: state-conditioned supervised static router
+encoder_matched: true
+evidence_budget_matched: true
+actor_critic: false
+

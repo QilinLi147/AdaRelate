@@ -1,0 +1,19 @@
+schema: adarelate_frozen_config_v1
+dataset: seedv
+scope: exploratory-reused-outer
+classes: 5
+subjects: 16
+seeds: [8635]
+model:
+  width: 48
+  max_actions: 6
+training:
+  batch_size: 384
+  learning_rate: 0.0003
+  epochs: 20
+  warmup_epochs: 8
+  patience: 6
+output_rule:
+  name: exponential
+  decay: 0.99
+

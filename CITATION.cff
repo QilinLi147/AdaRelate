@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite our ICLR 2027 paper when using AdaRelate."
+title: "AdaRelate"
+type: software
+license: MIT
+repository-code: "https://github.com/QilinLi147/AdaRelate"
+authors:
+  - given-names: "Qilin"
+    family-names: "Li"
+  - given-names: "Bianna"
+    family-names: "Chen"
+  - given-names: "Zelin"
+    family-names: "Song"
+  - given-names: "Yulin"
+    family-names: "Wang"
+  - given-names: "Gao"
+    family-names: "Huang"
+preferred-citation:
+  type: conference-paper
+  title: "AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition"
+  collection-title: "The Fifteenth International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=WR7MuVZTH0"
+  authors:
+    - given-names: "Qilin"
+      family-names: "Li"
+    - given-names: "Bianna"
+      family-names: "Chen"
+    - given-names: "Zelin"
+      family-names: "Song"
+    - given-names: "Yulin"
+      family-names: "Wang"
+    - given-names: "Gao"
+      family-names: "Huang"

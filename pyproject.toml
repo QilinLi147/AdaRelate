@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adarelate"
+version = "1.0.0"
+description = "AdaRelate: sequential multiscale evidence acquisition for EEG emotion recognition"
+authors = [{name = "Qilin Li"}, {name = "Bianna Chen"}, {name = "Zelin Song"}, {name = "Yulin Wang"}, {name = "Gao Huang"}]
+keywords = ["EEG", "emotion recognition", "adaptive computation", "reinforcement learning"]
+
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+  "scikit-learn>=1.3,<1.8",
+  "PyYAML>=6,<7",
+  "torch==2.5.1",
+  "pytest>=8,<9",
+]
+
+[project.urls]
+Paper = "https://openreview.net/forum?id=WR7MuVZTH0"
+Repository = "https://github.com/QilinLi147/AdaRelate"
+
+[project.scripts]
+adarelate-prepare = "scripts.prepare_dataset:main"
+adarelate-select = "scripts.train_selection:main"
+adarelate-refit = "scripts.fresh_refit:main"
+adarelate-evaluate = "scripts.evaluate_outer:main"
+
+[tool.setuptools.packages.find]
+include = ["adarelate*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
